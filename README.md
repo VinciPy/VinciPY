@@ -1,70 +1,82 @@
-## 💜 Olá, meu nome é <strong>Vinicius</strong>
+<div align="center">
 
-<img src="ilustration.svg" min-width="400px" max-width="400px" width="400px" align="right" alt="IlustrationVinciOPy">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a3d,50:7b2ff7,100:f107a3&height=200&section=header&text=Vinicius%20Santana&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20DevOps&descAlignY=58&descSize=18" width="100%" />
 
-<p align="left"> 
- Olá pessoa anonima, meu nome é Vinicius, sou Desenvolvedor BackEnd DevOps. Estou disponível para freelas, caso precise contratar meu serviço entre em contato.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C77DFF&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+pessoa+an%C3%B4nima!+%F0%9F%91%8B;Backend+%7C+DevOps+%7C+APIs;Python+%E2%80%A2+Node.js+%E2%80%A2+Go+%E2%80%A2+PHP;Dispon%C3%ADvel+para+freelas+%F0%9F%9A%80" alt="Typing SVG" /></a>
+
+<p>
+  <a href="https://linkedin.com/in/vinicius-santana-9180431a3/"><img src="https://img.shields.io/badge/LinkedIn-7b2ff7?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=vincipy&style=for-the-badge&color=f107a3&label=VISITAS" />
 </p>
 
-<p align="left">
-  🌈 Habilidades: <strong>
-  </strong>
+</div>
+
+---
+
+<img src="ilustration.svg" width="340" align="right" alt="Ilustração VinciPy" />
+
+### 💜 Sobre mim
+
+- 🛠️ Desenvolvedor **Backend** com foco em **DevOps**
+- ⚙️ Construo APIs, automações e pipelines de deploy
+- 🐳 Curto containers, Linux e infraestrutura bem feita
+- 💼 **Disponível para freelas** — bora conversar?
+- 💬 Me chama no LinkedIn pra projetos (ou só bater papo)
+
+<br clear="right" />
+
+### ⌨️ Backend
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-  <img align="left"  src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+### 🌈 Frontend
 
-  <img align="left"  src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-
-  <img align="left"  src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-
-  <img align="left"  src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white">
-
-  <img align="left"  src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D">
-  
-  <img align=""  src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-
-<p align="left" margin="2px">
-  ⌨️ Habilidades: 
-</p>
-  
-  <img align="left"  src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-
-  <img align="left"  src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white">
-
-  <img align=""  src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-
-  <img align="left" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-
-  <img align="left"  src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
-
-  <img align="left" src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge">
-
-  <img align=""  src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
-
-  <img align="left"  src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-
-  <img align=""  src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
-
-<p align="left">
-  💼 Ferramentas: <strong> Docker, IntelliJ Idea, Git, GitHub.</strong>
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
 </p>
 
-<p align="left">
-  💌 Se você deseja realizar um projeto comigo (ou bater papo), me envie uma mensagem: ⤵️
+### 🚀 DevOps & Ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
 </p>
 
+---
 
-<p align='right'>&nbsp;
+<div align="center">
 
-<img align="right" margin="2px" src="https://github-readme-stats-sigma-five.vercel.app/api?username=vincipy&show_icons=true&locale=en&theme=synthwave" alt="vincipy" /></p>
+### 📊 Estatísticas
 
-<h3 align="left">Linkedin</h3>
-<p style="white" align="left">
-<a href="https://linkedin.com/in/vinicius-santana-9180431a3/" align="left" target="blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="vinicius-santana-9180431a3/" height="30" width="40" /></a>
-</p>
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=vincipy&show_icons=true&locale=pt-br&theme=synthwave&hide_border=true&border_radius=12" />
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=vincipy&layout=compact&locale=pt-br&theme=synthwave&hide_border=true&border_radius=12" />
 
-<h3 align="left">Linguagens e ferramentas gerais:</h3>
-<p align="left"> <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href=""><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" />
-</a></p>
+<img width="85%" src="https://github-readme-activity-graph.vercel.app/graph?username=vincipy&bg_color=2b213a&color=f107a3&line=7b2ff7&point=ffffff&area=true&hide_border=true&radius=12" />
 
-![snake gif](https://github.com/VinciPy/VinciPY/blob/output/github-snake.svg%20dist/github-snake-dark.svg%3Fpalette%3Dgithub-dark%20dist/ocean.gif)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VinciPy/VinciPY/output/github-snake-dark.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/VinciPy/VinciPY/output/github-snake.svg" />
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a3d,50:7b2ff7,100:f107a3&height=110&section=footer" width="100%" />
+
+</div>
