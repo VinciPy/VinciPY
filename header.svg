@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <style>
+    .bg{fill:#0d1117}.bar{fill:#161b22}
+    text{font-family:'JetBrains Mono','Fira Code',Consolas,monospace;font-size:16px}
+    .p{fill:#7ee787}.c{fill:#e6edf3}.d{fill:#8b949e}.a{fill:#d2a8ff}.b{fill:#79c0ff}.r{fill:#ff7b72}
+    .big{font-size:34px;font-weight:700;fill:#e6edf3}
+    .l{opacity:0;animation:in .4s ease forwards}
+    .l1{animation-delay:.3s}.l2{animation-delay:1s}.l3{animation-delay:1.7s}.l4{animation-delay:2.4s}.l5{animation-delay:3.1s}.l6{animation-delay:3.8s}.l7{animation-delay:4.5s}
+    @keyframes in{to{opacity:1}}
+    .cur{fill:#7ee787;animation:blink 1s steps(1) infinite 4.5s;opacity:0}
+    @keyframes blink{0%{opacity:1}50%{opacity:0}}
+  </style>
+  <rect class="bg" width="900" height="300" rx="14"/>
+  <rect class="bar" width="900" height="36" rx="14"/><rect class="bar" y="22" width="900" height="14"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f56"/><circle cx="44" cy="18" r="6" fill="#ffbd2e"/><circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="23" text-anchor="middle" class="d" style="font-size:13px">vinci@arch: ~</text>
+
+  <text x="32" y="80" class="l l1"><tspan class="p">➜</tspan><tspan class="b"> ~</tspan><tspan class="c"> whoami</tspan></text>
+  <text x="32" y="122" class="big l l2">Vinicius Santana</text>
+  <text x="32" y="168" class="l l3"><tspan class="p">➜</tspan><tspan class="b"> ~</tspan><tspan class="c"> cat focus.yml</tspan></text>
+  <text x="32" y="198" class="l l4"><tspan class="a">architecture</tspan><tspan class="d">: </tspan><tspan class="c">distributed systems · cloud · platform</tspan></text>
+  <text x="32" y="224" class="l l5"><tspan class="a">ai_agents</tspan><tspan class="d">:    </tspan><tspan class="c">LLM agents · tool use · MCP · RAG · evals</tspan></text>
+  <text x="32" y="250" class="l l6"><tspan class="a">security</tspan><tspan class="d">:     </tspan><tspan class="c">appsec · threat modeling · </tspan><tspan class="r">offensive</tspan></text>
+  <text x="32" y="282" class="l l7"><tspan class="p">➜</tspan><tspan class="b"> ~</tspan></text>
+  <rect class="cur" x="62" y="268" width="10" height="18"/>
+</svg>
