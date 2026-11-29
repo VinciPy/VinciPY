@@ -17,7 +17,7 @@
 
   <text x="32" y="80" class="l l1"><tspan class="p">➜</tspan><tspan class="b"> ~</tspan><tspan class="c"> whoami</tspan></text>
   <text x="32" y="122" class="big l l2">Vinicius Santana</text>
-  <text x="32" y="168" class="l l3"><tspan class="p">➜</tspan><tspan class="b"> ~</tspan><tspan class="c"> cat focus.yml</tspan></text>
+  <text x="32" y="168" class="l l3"><tspan class="p">➜</tspan><tspan class="b"> ~</tspan><tspan class="c"> man vinci</tspan></text>
   <text x="32" y="198" class="l l4"><tspan class="a">architecture</tspan><tspan class="d">: </tspan><tspan class="c">distributed systems · cloud · platform</tspan></text>
   <text x="32" y="224" class="l l5"><tspan class="a">ai_agents</tspan><tspan class="d">:    </tspan><tspan class="c">LLM agents · tool use · MCP · RAG · evals</tspan></text>
   <text x="32" y="250" class="l l6"><tspan class="a">security</tspan><tspan class="d">:     </tspan><tspan class="c">appsec · threat modeling · </tspan><tspan class="r">offensive</tspan></text>
