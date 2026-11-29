@@ -1,68 +1,70 @@
+<div align="center">
+
 <img src="./header.svg" width="100%" alt="vinci@arch: whoami" />
 
-```
-VINCI(1)                      User Commands                      VINCI(1)
+**Arquiteto de software** construindo sistemas distribuídos, **agentes de IA** e software que aguenta ataque.
 
-NAME
-       vinci - arquiteto de software, construtor de agentes, quebrador
-               de coisas (com autorização)
+<a href="https://linkedin.com/in/vinicius-santana-9180431a3/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=79c0ff" /></a>
+<img src="https://img.shields.io/badge/aberto_a_freelas-0d1117?style=flat-square&logo=rocket&logoColor=7ee787" />
 
-SYNOPSIS
-       vinci [--design sistemas] [--build agentes] [--break apps]
+</div>
 
-DESCRIPTION
-       Desenha sistemas distribuídos que não caem às 3h da manhã,
-       coloca agentes de LLM pra trabalhar de verdade (com as
-       permissões certas) e depois tenta invadir tudo isso pra ver
-       onde quebra.
+<br />
 
-       Acredita que todo agente é um vetor de ataque até que se
-       prove o contrário.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-OPTIONS
-       --design   microsserviços, event-driven, cloud, platform eng.
-       --build    agents, tool use, MCP, RAG, evals, orquestração
-       --break    appsec, threat modeling, pentest, prompt injection
-```
+#### 🏗️ Arquitetura
+Sistemas distribuídos, microsserviços e event-driven. Desenho de plataformas na cloud pensando em escala, observabilidade e custo.
 
-```
-                        ┌──────────────────────┐
-     requests ────────▶ │   gateway  (authz)   │
-                        └──────────┬───────────┘
-                    ┌──────────────┼──────────────┐
-                    ▼              ▼              ▼
-             ┌────────────┐ ┌────────────┐ ┌────────────┐
-             │  services  │ │   agents   │ │  sandbox   │
-             │ py · go·ts │ │ llm · mcp  │ │ untrusted  │
-             └─────┬──────┘ └─────┬──────┘ └────────────┘
-                   └──────┬───────┘
-                          ▼
-              [ postgres · redis · kafka ]       vinci.arch  v2026
-```
+</td>
+<td width="33%" valign="top">
 
-```
-THREAT MODEL
-       ASSET        café, foco, contexto do agente
-       THREAT       reunião que podia ser e-mail
-       THREAT       prompt injection em PDF "inofensivo"
-       MITIGATION   least privilege, logs, mais café
+#### 🤖 AI Agents
+Agentes com LLMs em produção: tool use, MCP, RAG, orquestração multiagente e avaliação (evals) de verdade.
 
-FILES
-       ~/projetos/projeto-1     framework de agentes com sandbox
-       ~/projetos/projeto-2     arquitetura event-driven de referência
-       ~/projetos/projeto-3     scanner de prompt injection
+</td>
+<td width="33%" valign="top">
 
-SEE ALSO
-       linkedin(1)    linkedin.com/in/vinicius-santana-9180431a3
-       freela(7)      aberto a projetos — manda mensagem
+#### 🛡️ Cybersecurity
+AppSec, threat modeling e segurança ofensiva. Também segurança de LLMs: prompt injection e sandboxing de agentes.
 
-BUGS
-       Refatora coisas que estavam funcionando.
+</td>
+</tr>
+</table>
 
-vinci 2026                       nov 2026                         VINCI(1)
-```
+### `$ stack`
 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,go,ts,nodejs,django,postgres,redis,kafka&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,linux,githubactions,bash&theme=dark" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-0d1117?style=flat-square&logo=anthropic&logoColor=d2a8ff" />
+  <img src="https://img.shields.io/badge/MCP-0d1117?style=flat-square&logo=modelcontextprotocol&logoColor=d2a8ff" />
+  <img src="https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logo=langchain&logoColor=d2a8ff" />
+  <img src="https://img.shields.io/badge/Ollama-0d1117?style=flat-square&logo=ollama&logoColor=d2a8ff" />
+  <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=ff7b72" />
+  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=flat-square&logo=burpsuite&logoColor=ff7b72" />
+  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=flat-square&logo=wireshark&logoColor=ff7b72" />
+  <img src="https://img.shields.io/badge/OWASP-0d1117?style=flat-square&logo=owasp&logoColor=ff7b72" />
+</p>
+
+### `$ ls ./projetos`
+
+| Projeto | O que é |
+|---|---|
+| [**projeto-1**](https://github.com/VinciPy) | _Ex.: framework de agentes com sandbox e controle de permissões_ |
+| [**projeto-2**](https://github.com/VinciPy) | _Ex.: arquitetura de referência event-driven na AWS_ |
+| [**projeto-3**](https://github.com/VinciPy) | _Ex.: scanner de prompt injection para apps com LLM_ |
+
+<br />
+
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VinciPy/VinciPY/output/github-snake-dark.svg" />
-  <img alt="snake" width="100%" src="https://raw.githubusercontent.com/VinciPy/VinciPY/output/github-snake.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/VinciPy/VinciPY/output/github-snake.svg" />
 </picture>
+</div>
